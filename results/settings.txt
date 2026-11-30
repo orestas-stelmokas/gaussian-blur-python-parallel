@@ -1,0 +1,6 @@
+image=/home/s4mtys/pixie-sddm/screenshot.png
+kernel=5
+sigma=1.0
+sizes=[256, 2048]
+processes=[1, 2, 4, 8, 16]
+repeats=5
